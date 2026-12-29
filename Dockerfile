@@ -13,7 +13,7 @@ WORKDIR /root/zira
 COPY . .
 
 RUN pip install --no-cache-dir --upgrade pip
-RUN pip install --no-cache-dir validators sqlalchemy psycopg2-binary heroku3 pytz requests psutil aiohttp pySmartDL
+RUN pip install --no-cache-dir validators sqlalchemy "psycopg[binary]" psycopg2-binary heroku3 pytz requests psutil aiohttp pySmartDL
 RUN pip install --no-cache-dir -r requirements.txt
 
 CMD ["python3", "-m", "zira"]

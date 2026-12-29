@@ -33,3 +33,4 @@ html-telegraph-poster
 telegraph
 aiohttp-socks
 sqlalchemy-json
+moviepy==1.0.3

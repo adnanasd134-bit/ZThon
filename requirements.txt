@@ -32,3 +32,4 @@ lxml_html_clean
 html-telegraph-poster
 telegraph
 aiohttp-socks
+sqlalchemy-json

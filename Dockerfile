@@ -16,4 +16,4 @@ RUN pip install --no-cache-dir --upgrade pip
 RUN pip install --no-cache-dir validators sqlalchemy "psycopg[binary]" psycopg2-binary heroku3 pytz requests psutil aiohttp pySmartDL
 RUN pip install --no-cache-dir -r requirements.txt
 
-CMD ["python3", "-m", "zira"]
+CMD ["sh", "-c", "PYTHONPATH=/app python3 zira/__main__.py"]

@@ -29,7 +29,7 @@ from ...sql_helper.globals import gvarstatus
 from ..resources.states import states
 
 LOGS = logging.getLogger(__name__)
-imdb = IMDb('http')
+imdb = IMDb()
 
 
 mov_titles = [

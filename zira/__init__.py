@@ -7,7 +7,7 @@ try:
 except ImportError:
     heroku3 = None
 
-from .config import Config
+from .Config import Config
 from .core.logger import logging
 from .core.session import zedub
 from .helpers.functions.converter import Convert
